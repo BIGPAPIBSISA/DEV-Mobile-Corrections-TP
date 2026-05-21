@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1012199602704",
+    "project_id": "tp4l-b1646",
+    "storage_bucket": "tp4l-b1646.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012199602704:android:00bb37879b4f45064de895",
+        "android_client_info": {
+          "package_name": "com.example.tp4_a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMDesjQp5i8SFERPJn_Ka5fDBqPW3hJTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

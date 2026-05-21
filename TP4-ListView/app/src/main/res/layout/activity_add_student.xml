@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    tools:context=".AddStudent">
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Student Name"
+        android:padding="10sp"
+        android:id="@+id/stdname"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Android"
+        android:padding="10sp"
+        android:inputType="numberDecimal"
+        android:id="@+id/etg1"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Big data"
+        android:padding="10sp"
+        android:inputType="numberDecimal"
+        android:id="@+id/etg2"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Angular "
+        android:padding="10sp"
+        android:inputType="numberDecimal"
+        android:id="@+id/etg3"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="UX"
+        android:padding="10sp"
+        android:inputType="numberDecimal"
+        android:id="@+id/etg4"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Database"
+        android:padding="10sp"
+        android:inputType="numberDecimal"
+        android:id="@+id/etg5"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="C++"
+        android:padding="10sp"
+        android:inputType="numberDecimal"
+        android:id="@+id/etg6"/>
+
+
+    <Button
+        android:id="@+id/valider"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VALIDER"/>
+
+</LinearLayout>

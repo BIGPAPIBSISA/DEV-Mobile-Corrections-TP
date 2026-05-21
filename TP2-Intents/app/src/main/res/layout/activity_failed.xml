@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FailedActivity">
+
+    <TextView
+        android:id="@+id/resultF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="result is"
+        android:textSize="20dp"
+        android:padding="10dp"
+        />
+
+
+
+    <ImageView
+        android:layout_marginTop="100dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/fail"
+        />
+
+
+
+    <LinearLayout
+        android:layout_marginTop="150dp"
+        android:padding="10dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/PhoneNumberF"
+            android:hint="Phone Number"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/failed_style"
+            android:layout_height="45dp"/>
+
+        <Button
+            android:id="@+id/sendSmsF"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="Envoyer Par SMS"
+            android:textColor="@color/white"
+            android:background="@drawable/failed_button_style"
+            android:layout_height="45dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
